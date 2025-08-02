@@ -1,0 +1,610 @@
+@font-face {
+    font-family: "Yekan_Bakh";
+    src: url("../fonts/Yekan_Bakh/YEKAN-BAKH-EN-05-MEDIUM.TTF");
+    src: url("../fonts/Yekan_Bakh/YEKAN-BAKH-EN-04-REGULAR.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN-BAKH-EN-06-BOLD.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN-BAKH-EN-03-LIGHT.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN-BAKH-EN-08-FAT.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN-BAKH-EN-07-HEAVY.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 04\ REGULAR.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 05\ MEDIUM.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 06\ BOLD.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 03\ LIGHT.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 07\ HEAVY.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 02\ THIN.TTF") format("TTF"),
+        url("../fonts/Yekan_Bakh/YEKAN\ BAKH\ FANUM\ 08\ FAT.TTF") format("TTF"),
+        /* woff font */
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Medium.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Regular.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Light.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Bold.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Heavy.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Fat.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Thin.woff") format("woff"),
+        url("../fonts/Yekan_Bakh/wotf/YekanBakh-Hairline.woff") format("woff"),
+        /* woff2 */
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Medium.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Regular.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Light.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Bold.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Heavy.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Fat.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Thin.woff2") format("woff2"),
+        url("../fonts/Yekan_Bakh/wotf2/YekanBakh-Hairline.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal
+}
+
+/* === All Reset Style === */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Yekan_Bakh';
+    color: #fff;
+    max-width: 1620px;
+}
+
+html,
+body {
+    max-width: 1620px;
+    margin: 0 auto !important;
+    height: 100%;
+    font-family: sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.5;
+    overflow: hidden;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+    border: none;
+    background: none;
+    outline: none;
+}
+
+a {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+
+/* MY Custom Style */
+
+.yellow {
+    color: #FFD37E !important;
+}
+
+html {
+    position: relative;
+}
+
+/* html::after
+{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    background: url(../img/bg-login.svg);
+    background-size: contain;
+    background-position: left top;
+    background-repeat: no-repeat;
+} */
+
+
+body {
+    background-color: #1A1A1A;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    width: 40%;
+    height: 40%;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background: url(../img/right-top.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right top;
+    z-index: 1;
+    opacity: .5;
+}
+
+body::after {
+    content: "";
+    width: 40%;
+    height: 40%;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    background: url(../img/left-botom.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    z-index: 1;
+    opacity: .5;
+}
+
+.bg-login {
+    position: relative;
+}
+
+.bg-login::before {
+    content: "";
+    width: 120%;
+    height: 110%;
+    position: absolute;
+    inset: 0px;
+    z-index: 50;
+    background: url(../img/bg-login.png) center center / contain no-repeat;
+    margin-left: 38px;
+    margin-top: -78px;
+}
+
+.right-side {
+    position: relative;
+    z-index: 600 !important;
+    width: 50%;
+    margin-right: 100px;
+}
+
+.right-side>* {
+    direction: rtl;
+}
+
+.right-side .welcome {
+    font-size: 25px;
+}
+
+.mibtn {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold !important;
+    letter-spacing: 1px;
+    height: 40px;
+    width: 350px;
+    height: 100px;
+    padding-right: 110px;
+    cursor: pointer;
+    opacity: 1;
+    transition: .3s opacity !important;
+}
+
+.mibtn:hover {
+    opacity: .7;
+}
+
+.mibtn img {
+    width: 25px;
+    height: 25px;
+    margin-left: 5px;
+}
+
+.btn1,
+.btn2,
+.btn3 {
+    position: relative;
+}
+
+.btn3 {
+    padding-right: 108px !important;
+    font-size: 13px !important;
+}
+
+.btn1::before {
+    content: "";
+    width: 130%;
+    height: 130%;
+    position: absolute;
+    background: url(../img/btn1.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    margin-top: 35px;
+    cursor: pointer;
+}
+
+.btn2::before {
+    content: "";
+    width: 130%;
+    height: 130%;
+    position: absolute;
+    background: url(../img/btn2.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    margin-top: 35px;
+    cursor: pointer;
+}
+
+.btn3::before {
+    content: "";
+    width: 110%;
+    height: 78%;
+    position: absolute;
+    background: url(../img/btn3.png);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    z-index: -1;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.btn3::before:hover {
+    cursor: pointer !important;
+}
+
+.concircle {
+    margin-top: 30px !important;
+    margin-right: 110px;
+    position: relative;
+    background: radial-gradient(circle, #ffd47e05, #1A1A1A);
+}
+
+.concircle::before {
+    content: "";
+    width: 0px;
+    height: 0px;
+    margin: 0 auto;
+    inset: 0px;
+    position: absolute;
+    box-shadow: 49px 37px 86px 25px #ffd47e3a;
+}
+
+.concircle::after {
+    content: "";
+    width: 0px;
+    height: 0px;
+    margin: 0 auto;
+    inset: 0px;
+    position: absolute;
+    box-shadow: -49px 37px 86px 25px #ffd47e3a;
+}
+
+.circle img {
+    width: 100%;
+    height: 100%;
+    transition: .2s !important;
+}
+
+
+
+.circle {
+    max-width: 45px !important;
+    max-height: 45px !important;
+    margin: 0 5px;
+    padding: 10px !important;
+    border-radius: 200px !important;
+    border: 2px solid #FFD37E !important;
+    cursor: pointer;
+    box-shadow: 0px 0px 100px 6px transparent;
+    transition: .3s !important;
+    opacity: 1;
+
+}
+
+.circle:hover {
+    opacity: .6;
+    background-color: #1A1A1A;
+
+}
+
+.circle:hover img {
+    width: 80% !important;
+    height: 80% !important;
+}
+
+
+
+@media screen and (max-width: 1200px) {
+    .circle {
+        max-width: 45px !important;
+        max-height: 45px !important;
+        margin: 0 5px;
+        padding: 10px !important;
+        border-radius: 200px !important;
+        border: 2px solid #FFD37E !important;
+        cursor: pointer;
+        box-shadow: 0px 0px 100px 6px transparent;
+        transition: .3s !important;
+    }
+
+    .concircle {
+        margin-right: 20px;
+        position: relative;
+    }
+
+    .welcome {
+        margin-bottom: 10px !important;
+        font-size: 18px !important;
+        margin-right: -70px !important;
+    }
+
+    .mibtn {
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        letter-spacing: 1px;
+        height: 40px;
+        width: 27vw;
+        height: 101px;
+        padding-right: 20px;
+        cursor: pointer;
+        font-size: 14px;
+        margin-top: -7px !important;
+        max-width: 280px;
+    }
+
+    .mibtn:nth-child(4) {
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        letter-spacing: 1px;
+        height: 40px;
+        width: 33vw;
+        height: 101px;
+        padding-right: 20px;
+        cursor: pointer;
+        font-size: 14px;
+        margin-top: -20px !important;
+        max-width: 303px;
+        margin-right: -98px;
+        min-width: 350px;
+    }
+
+    .mibtn span {
+        padding-top: 13px !important;
+    }
+
+    .mibtn:nth-child(4) span {
+        padding-top: 17px !important;
+    }
+
+    .mibtn img {
+        margin-top: 13px;
+        width: 20px;
+        height: 20px;
+    }
+
+    .btn3::before {
+        content: "";
+        width: 31.5vw;
+        height: 6.1vw;
+        position: absolute;
+        background-size: cover;
+        background-position: top;
+        background-repeat: no-repeat;
+        z-index: -1;
+        margin-top: 13px;
+        cursor: pointer;
+        min-width: 275px;
+        min-height: 55px;
+        max-height: 61px;
+        max-width: 298px;
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+
+
+    .btn1::before {
+        content: "";
+        width: 190%;
+        height: 150%;
+        position: absolute;
+        background: url(../img/btn1-sm.svg);
+        background-size: cover;
+        background-position: right;
+        z-index: -1;
+        margin-top: 35px;
+        cursor: pointer;
+        max-width: 250px;
+    }
+
+
+    .mibtn-sm {
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: lighter;
+        letter-spacing: 0px;
+        height: 50px;
+        width: 50% !important;
+        cursor: pointer;
+        opacity: 1;
+        transition: .5s !important;
+        font-size: 14px !important;
+    }
+
+
+    .btn1-sm {
+        position: relative;
+        overflow: hidden;
+        font-weight: bold;
+    }
+
+    .btn1-sm::before {
+        content: "";
+        width: 100%;
+        height: 60px !important;
+        position: absolute;
+        inset: 0px !important;
+        background: url(../img/bg-btn1-sm.png);
+        background-size: 130% !important;
+        background-repeat: repeat;
+        background-position: center;
+        overflow: hidden;
+        z-index: -1;
+    }
+
+    .btn2-sm {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .btn2-sm::before {
+        content: "";
+        width: 100%;
+        height: 60px !important;
+        position: absolute;
+        inset: 0px !important;
+        background: url(../img/bg-btn2-sm.png);
+        background-size: 130% !important;
+        background-repeat: repeat;
+        background-position: center;
+        z-index: -1;
+    }
+
+    .btn1-sm::after,
+    .btn2-sm::after {
+        content: "";
+        width: 103%;
+        height: 60px !important;
+        position: absolute;
+        background: url(../img/border-sm.png);
+        background-size: 100% !important;
+        background-repeat: no-repeat;
+        background-position: all;
+        overflow: hidden;
+        z-index: 1;
+        top: -2px !important;
+    }
+
+    .btn1-sm span::after,
+    .btn2-sm span::after {
+        content: "";
+        width: 100%;
+        height: 100% !important;
+        position: absolute;
+        background: url(../img/border-down.png);
+        background-size: 103% !important;
+        background-repeat: no-repeat;
+        background-position: center bottom;
+        overflow: hidden;
+        z-index: 5;
+        left: 0px !important;
+        right: 0px !important;
+        bottom: -2px !important;
+    }
+
+
+
+    .mibtn-sm span {
+        font-size: 16px !important;
+        margin: 0 5px;
+        font-weight: bold;
+    }
+
+    .mibtn-sm img {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+
+    .right-side {
+        position: relative;
+        z-index: 600 !important;
+        width: 100% !important;
+        margin-right: 0px !important;
+    }
+
+    .welcome {
+        margin-bottom: 0px !important;
+        font-size: 18px !important;
+        margin-right: 0px !important;
+        width: 100%;
+        text-align: right !important;
+    }
+
+    .bg-login::before {
+        display: none;
+    }
+
+    .bg-login {
+        width: 100%;
+        height: 55% !important;
+        position: relative;
+        z-index: 50;
+        background: url(../img/bg-login-sm.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+    }
+
+
+    body::after,
+    body::before {
+        display: none;
+    }
+
+
+
+    .btn3-sm {
+        width: 100% !important;
+        min-width: 100% !important;
+        height: 57px !important;
+        padding: 0px !important;
+        border: 4px solid #2B2213;
+        border-radius: 15px;
+        background: radial-gradient(circle, rgba(64, 55, 36, 1) 37%, rgba(64, 55, 36, 1) 0%, rgba(47, 41, 28, 1) 100%);
+        box-shadow: inset 0px 3px 1px #ffffff7c, inset 0px -3px 1px #443A27;
+    }
+
+    .btn3::before {
+        display: none;
+    }
+
+    .btn3-sm span {
+        margin: 0px !important;
+        padding: 0px !important;
+        padding-top: 3px !important;
+        padding-right: 3px !important;
+        font-size: 13px !important;
+    }
+
+    .btn3-sm img {
+        margin: 0px !important;
+        padding: 0px !important;
+        width: 25px;
+        height: 25px;
+    }
+
+    .concircle {
+        margin: 0px !important;
+        padding: 0px !important;
+        margin-bottom: 50px !important;
+        margin-top: 10px !important;
+    }
+
+    .circle {
+        width: 37px;
+        height: 37px;
+    }
+
+
+}
